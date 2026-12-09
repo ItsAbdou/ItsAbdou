@@ -2,7 +2,7 @@
 - 👀 I’m interested in coding , robotics , space and many other things !
 - 🌱 I’m currently learning Python .
 - 💞️ I’m looking to collaborate on projects 
-- 📫 How to reach me : supergamer3565 in discord :D
+- 📫 How to reach me :
 
 <!---
 ItsAbdou/ItsAbdou is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
